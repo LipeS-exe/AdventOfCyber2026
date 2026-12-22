@@ -1,5 +1,4 @@
-
-# 🎄 Advent of Cyber 2026 — Dia 14: /home Alone
+# Advent of Cyber 2026 — Dia 4: /home Alone
 
 > **Evento:** TryHackMe — Advent of Cyber 2026
 > **Data:** 14/12/2026
@@ -83,4 +82,4 @@ Durante a catalogação, ela encontra uma máquina de testes antiga e empoeirada
 
 ### Anexos / Capturas de Tela (Opcional)
 
-- `![Evidência da análise no terminal Linux](./prints/dia14_evidencia1.png)`
+![1797622786145](image/Relatorio-CTF/1797622786145.png)

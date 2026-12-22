@@ -1,5 +1,4 @@
-
-# Advent of Cyber 2026 — Dia 11: Key Under The Mat
+# Advent of Cyber 2026 — Dia 2: Key Under The Mat
 
 > **Evento:** TryHackMe — Advent of Cyber 2026
 > **Data:** 11/12/2026
@@ -24,17 +23,14 @@ Painel Soc estava piscando sem parar desde o amanhecer, varios alertas chegaram 
 
 ### 3. Perguntas e Bandeiras (Flags)
 
-
 **Tarefa 1 — What Makes a Password Weak**
 
 - **Resposta1 :** `Credential Stuffing`
 - **Resposta 2: Keyboard walk pattern**
 
-
 **Tarefa 2 —  A Password Nobody Can Guess**
 
 - **Resposta 1:** `Length`
-
 
 **Tarefa 3 — Managing and Protecting Passwords**
 
@@ -48,8 +44,6 @@ Painel Soc estava piscando sem parar desde o amanhecer, varios alertas chegaram 
 
 **Ativade 3 - The Spare Key:** `THM{MFA_St0ps_Br34ch3s}`
 
-
-
 ---
 
 ## 4. Mitigação e Contramedidas (Visão Defensiva)
@@ -60,15 +54,13 @@ Painel Soc estava piscando sem parar desde o amanhecer, varios alertas chegaram 
 
 - Senhas francas = qualquer invasor não tenham dificuldade de adivinhar, quebrar ou encontrar com o mínimo ed esforço, exemplo 'Senha123' ou nome de um animal de estimação 'Caramelo0157', ela é porque um invasor/atacante que fizer um pesquisa sobre seu alvo vai ter informações pessoais e ou frase como iloveyou, frase comum, aparece no top 20 senhas vazadas todos os anos.
 - Senhas Fortes =
+
   - min. 16 characters(Quanto maior...melhor!)
   - complexidade(A-Z@%#@$), mistura de characters
   - Única senha, não tenham um chave "Mestra" que abre tudo, tente utilizar um senha para cada aplicação
   - Dica para guarda senha utilize BitWarden
 - Gerenciador de Senhas = Local onde vc salva suas senhas que possui a funcionalide de preenchimento automatico, eles possuir um senha mestra que serve para acessa todas a senhas
 - Autenticação Multi-Fator(MFA): Além de utilização da senha(Algo que você sabe), vai pedir um segunda identificação que po ser,  Telefone ou um Aplicativo autenticador(Algo que você tem) e também pode ser uma impressão digital ou rosto(Algo que você é )
-
-
-
 - | Tipos de ataques    | Como Funciona                                                                | O que ele explora                                                      |
   | ------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
   | Brute Force         | Tenta todas as combinações de personagens possíveis de forma sistemática | Senhas curtas com variedade de caracteres limitadas                    |
@@ -78,3 +70,29 @@ Painel Soc estava piscando sem parar desde o amanhecer, varios alertas chegaram 
 ---
 
 ### Anexos / Capturas de Tela
+
+![1797620872957](image/CTF2/1797620872957.png)![1797620897749](image/CTF2/1797620897749.png)
+
+1° Imagem a esquerda(Categórias de Senhas) e 2° Imagem a direita(Quiz de senhas se são fracas ou fortes )
+
+Categórias que um senha deve possuir ou pode demonstrar fraquezas
+
+![1797620949026](image/CTF2/1797620949026.png)![1797620964850](image/CTF2/1797620964850.png)
+
+1° imagem: Acertei quase todos e o motivo de não ter gabaritado está na 2° imagem
+
+![1797621142352](image/CTF2/1797621142352.png)![1797621158163](image/CTF2/1797621158163.png)
+
+Um bom hacker antes de começar a hackeia ele vai juntar informações(footprint) de seu alvo e fazer um perfil
+
+![1797621316236](image/CTF2/1797621316236.png)![1797621325227](image/CTF2/1797621325227.png)
+
+Atividade prática, onde tinhamos que analisar um perfil em um rede social de fantásia e tentar identificar uma possível senha atrávés desses perfil
+
+![1797621447526](image/CTF2/1797621447526.png)![1797621454477](image/CTF2/1797621454477.png)
+
+De todos esses foi o mais díficil, não conseguir analisar algo obvio até as 4° primeiras tentativas, como podemos ver o a resposta destacado em verde, foi meu ultimato juntar seu nome + ano importante, se não ia fracassar nesse teste
+
+![1797621673914](image/CTF2/1797621673914.png)![1797621680064](image/CTF2/1797621680064.png)
+
+Nessa Lab/CTF estavamos investigando um roubo de senhas, e no final tivemos essa dica e alteramos as senhas que tinham sido vazadas.

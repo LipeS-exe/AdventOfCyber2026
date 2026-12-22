@@ -1,4 +1,4 @@
-# Advent of Cyber 2026 — Dia 10: Who's Home?
+# Advent of Cyber 2026 — Dia 1: Who's Home?
 
 > **Evento:** TryHackMe — Advent of Cyber 2026
 > **Data:** 10/12/2026
@@ -87,7 +87,7 @@ Ao inspecionar as contas locais e os eventos recentes do sistema, identificou-se
 
 ---
 
-### Anexos / Capturas de Tela 
+### Anexos / Capturas de Tela
 
 ![1797023493866](image/WhosHome/1797023493866.png)
 
